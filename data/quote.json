@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T01:05+00:00",
+ "aggiornato": "2026-12-16T15:56+00:00",
  "mercati": [
   {
    "id": "iran",
@@ -11,7 +11,7 @@
      "prob": 0.55,
      "acquisto": 0.5,
      "vendita": 0.6,
-     "volume": 2316212,
+     "volume": 2332725,
      "chiusura": "2027-01-01T15:00:00Z",
      "stato": "active"
     },
@@ -63,10 +63,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27-28",
      "esito": "Entro il 1° gennaio 2028",
      "etichetta": "Gen 2028",
-     "prob": 13.5,
-     "acquisto": 13.0,
-     "vendita": 14.0,
-     "volume": 171998,
+     "prob": 14.5,
+     "acquisto": 14.0,
+     "vendita": 15.0,
+     "volume": 172977,
      "chiusura": "2028-01-01T15:00:00Z",
      "stato": "active"
     },
@@ -77,7 +77,7 @@
      "prob": 28.5,
      "acquisto": 28.0,
      "vendita": 29.0,
-     "volume": 157744,
+     "volume": 157762,
      "chiusura": "2029-01-20T15:00:00Z",
      "stato": "active"
     }
@@ -169,7 +169,7 @@
      "prob": 44.5,
      "acquisto": 44.0,
      "vendita": 45.0,
-     "volume": 901969,
+     "volume": 905786,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -180,7 +180,7 @@
      "prob": 34.5,
      "acquisto": 34.0,
      "vendita": 35.0,
-     "volume": 878957,
+     "volume": 880662,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -191,7 +191,7 @@
      "prob": 9.25,
      "acquisto": 9.2,
      "vendita": 9.3,
-     "volume": 496063,
+     "volume": 496113,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -213,7 +213,7 @@
      "prob": 2.5,
      "acquisto": 2.0,
      "vendita": 3.0,
-     "volume": 254165,
+     "volume": 256167,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -224,7 +224,7 @@
      "prob": 1.75,
      "acquisto": 1.7,
      "vendita": 1.8,
-     "volume": 479746,
+     "volume": 479946,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -235,7 +235,7 @@
      "prob": 1.75,
      "acquisto": 1.7,
      "vendita": 1.8,
-     "volume": 224716,
+     "volume": 227680,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     }
@@ -248,9 +248,9 @@
      "ticker": "KXBESTLLM-29DEC31-OAI",
      "esito": "OpenAI",
      "etichetta": "OpenAI",
-     "prob": 32.5,
+     "prob": 34.0,
      "acquisto": 30.0,
-     "vendita": 35.0,
+     "vendita": 38.0,
      "volume": 66,
      "chiusura": "2029-12-31T14:59:00Z",
      "stato": "active"
@@ -270,8 +270,8 @@
      "ticker": "KXBESTLLM-29DEC31-GOOG",
      "esito": "Google",
      "etichetta": "Google",
-     "prob": 10.5,
-     "acquisto": 8.0,
+     "prob": 10.0,
+     "acquisto": 7.0,
      "vendita": 13.0,
      "volume": 1352,
      "chiusura": "2029-12-31T14:59:00Z",
@@ -281,9 +281,9 @@
      "ticker": "KXBESTLLM-29DEC31-XAI",
      "esito": "xAI",
      "etichetta": "xAI",
-     "prob": 6.5,
+     "prob": 7.0,
      "acquisto": 3.0,
-     "vendita": 10.0,
+     "vendita": 11.0,
      "volume": 843,
      "chiusura": "2029-12-31T14:59:00Z",
      "stato": "active"
@@ -292,9 +292,9 @@
      "ticker": "KXBESTLLM-29DEC31-NVDA",
      "esito": "NVIDIA",
      "etichetta": "NVIDIA",
-     "prob": 6.5,
+     "prob": 7.0,
      "acquisto": 3.0,
-     "vendita": 10.0,
+     "vendita": 11.0,
      "volume": 124,
      "chiusura": "2029-12-31T14:59:00Z",
      "stato": "active"
@@ -303,9 +303,9 @@
      "ticker": "KXBESTLLM-29DEC31-META",
      "esito": "Meta",
      "etichetta": "Meta",
-     "prob": 4.0,
+     "prob": 4.5,
      "acquisto": 1.0,
-     "vendita": 7.0,
+     "vendita": 8.0,
      "volume": 462,
      "chiusura": "2029-12-31T14:59:00Z",
      "stato": "active"
