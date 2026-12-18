@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T11:38+00:00",
+ "aggiornato": "2026-12-18T11:14+00:00",
  "mercati": [
   {
    "id": "iran",
@@ -8,10 +8,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27",
      "esito": "Entro il 1° gennaio 2027",
      "etichetta": "Gen 2027",
-     "prob": 0.55,
-     "acquisto": 0.5,
-     "vendita": 0.6,
-     "volume": 2333142,
+     "prob": 0.7,
+     "acquisto": 0.6,
+     "vendita": 0.8,
+     "volume": 2368059,
      "chiusura": "2027-01-01T15:00:00Z",
      "stato": "active"
     },
@@ -22,7 +22,7 @@
      "prob": 3.0,
      "acquisto": 2.0,
      "vendita": 4.0,
-     "volume": 130555,
+     "volume": 131107,
      "chiusura": "2027-02-01T15:00:00Z",
      "stato": "active"
     },
@@ -33,7 +33,7 @@
      "prob": 4.5,
      "acquisto": 4.0,
      "vendita": 5.0,
-     "volume": 163475,
+     "volume": 163485,
      "chiusura": "2027-03-01T15:00:00Z",
      "stato": "active"
     },
@@ -41,10 +41,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27-27JUL",
      "esito": "Entro il 1° luglio 2027",
      "etichetta": "Lug 2027",
-     "prob": 8.5,
-     "acquisto": 8.0,
-     "vendita": 9.0,
-     "volume": 32147,
+     "prob": 10.5,
+     "acquisto": 10.0,
+     "vendita": 11.0,
+     "volume": 42264,
      "chiusura": "2027-07-01T14:00:00Z",
      "stato": "active"
     },
@@ -52,10 +52,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27-27OCT",
      "esito": "Entro il 1° ottobre 2027",
      "etichetta": "Ott 2027",
-     "prob": 10.5,
-     "acquisto": 9.0,
+     "prob": 11.0,
+     "acquisto": 10.0,
      "vendita": 12.0,
-     "volume": 7670,
+     "volume": 7672,
      "chiusura": "2027-10-01T14:00:00Z",
      "stato": "active"
     },
@@ -63,10 +63,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27-28",
      "esito": "Entro il 1° gennaio 2028",
      "etichetta": "Gen 2028",
-     "prob": 16.5,
-     "acquisto": 16.0,
-     "vendita": 17.0,
-     "volume": 173855,
+     "prob": 18.0,
+     "acquisto": 17.0,
+     "vendita": 19.0,
+     "volume": 173990,
      "chiusura": "2028-01-01T15:00:00Z",
      "stato": "active"
     },
@@ -74,10 +74,10 @@
      "ticker": "KXUSAIRANAGREEMENT-27-29JAN20",
      "esito": "Entro il 20 gennaio 2029",
      "etichetta": "Gen 2029",
-     "prob": 29.0,
-     "acquisto": 28.0,
-     "vendita": 30.0,
-     "volume": 157776,
+     "prob": 27.5,
+     "acquisto": 26.0,
+     "vendita": 29.0,
+     "volume": 158410,
      "chiusura": "2029-01-20T15:00:00Z",
      "stato": "active"
     }
@@ -166,10 +166,10 @@
      "ticker": "KXFRENCHPRES-27-MLEP",
      "esito": "Marine Le Pen (National Rally)",
      "etichetta": "Le Pen",
-     "prob": 44.5,
-     "acquisto": 44.0,
-     "vendita": 45.0,
-     "volume": 916132,
+     "prob": 45.5,
+     "acquisto": 45.0,
+     "vendita": 46.0,
+     "volume": 938083,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -180,7 +180,7 @@
      "prob": 34.5,
      "acquisto": 34.0,
      "vendita": 35.0,
-     "volume": 889610,
+     "volume": 894752,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -191,7 +191,18 @@
      "prob": 9.25,
      "acquisto": 9.2,
      "vendita": 9.3,
-     "volume": 496309,
+     "volume": 504603,
+     "chiusura": "2028-05-30T14:00:00Z",
+     "stato": "active"
+    },
+    {
+     "ticker": "KXFRENCHPRES-27-RGLU",
+     "esito": "Raphaël Glucksmann (Place Publique)",
+     "etichetta": "Glucksmann",
+     "prob": 3.5,
+     "acquisto": 3.0,
+     "vendita": 4.0,
+     "volume": 272528,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     },
@@ -207,28 +218,6 @@
      "stato": "active"
     },
     {
-     "ticker": "KXFRENCHPRES-27-RGLU",
-     "esito": "Raphaël Glucksmann (Place Publique)",
-     "etichetta": "Glucksmann",
-     "prob": 2.5,
-     "acquisto": 2.0,
-     "vendita": 3.0,
-     "volume": 268811,
-     "chiusura": "2028-05-30T14:00:00Z",
-     "stato": "active"
-    },
-    {
-     "ticker": "KXFRENCHPRES-27-JBAR",
-     "esito": "Jordan Bardella (National Rally)",
-     "etichetta": "Bardella",
-     "prob": 1.75,
-     "acquisto": 1.7,
-     "vendita": 1.8,
-     "volume": 499255,
-     "chiusura": "2028-05-30T14:00:00Z",
-     "stato": "active"
-    },
-    {
      "ticker": "KXFRENCHPRES-27-EPHI",
      "esito": "Édouard Philippe (Horizons)",
      "etichetta": "Philippe",
@@ -236,6 +225,17 @@
      "acquisto": 1.7,
      "vendita": 1.8,
      "volume": 227680,
+     "chiusura": "2028-05-30T14:00:00Z",
+     "stato": "active"
+    },
+    {
+     "ticker": "KXFRENCHPRES-27-JBAR",
+     "esito": "Jordan Bardella (National Rally)",
+     "etichetta": "Bardella",
+     "prob": 1.65,
+     "acquisto": 1.6,
+     "vendita": 1.7,
+     "volume": 506462,
      "chiusura": "2028-05-30T14:00:00Z",
      "stato": "active"
     }
@@ -270,9 +270,9 @@
      "ticker": "KXBESTLLM-29DEC31-GOOG",
      "esito": "Google",
      "etichetta": "Google",
-     "prob": 11.0,
-     "acquisto": 8.0,
-     "vendita": 14.0,
+     "prob": 9.5,
+     "acquisto": 7.0,
+     "vendita": 12.0,
      "volume": 1352,
      "chiusura": "2029-12-31T14:59:00Z",
      "stato": "active"
